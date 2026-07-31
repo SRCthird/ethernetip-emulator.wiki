@@ -1,4 +1,4 @@
-# BoolArray Datatype
+# Bool Array Datatype
 
 `BOOLARRAY` is a fixed-size array of boolean values. Unlike scalar types, it operates on the entire array by default and exposes a rich set of list-style helper methods for common bit-manipulation patterns.
 
