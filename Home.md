@@ -51,11 +51,11 @@ if __name__ == "__main__":
 | Guide | Description |
 |---|---|
 | [Datatypes Overview](datatypes) | All built-in types at a glance, and a step-by-step guide to creating custom datatypes |
-| [Basic Datatypes](basic_datatypes) | Scalar types: `BOOL`, integers, floats, and strings — shared `get_val` / `set_val` / `on_change` API |
-| [BoolArray](bool_array_datatype) | `BOOLARRAY` — bit-level access, list operations, bulk mutations |
-| [Numeric Arrays](numeric_array_datatypes) | `SINTARRAY` · `USINTARRAY` · `INTARRAY` · `UINTARRAY` · `DINTARRAY` · `UDINTARRAY` · `LINTARRAY` · `ULINTARRAY` |
-| [Real Arrays](real_array_datatypes) | `REALARRAY` · `LREALARRAY` — same API as numeric arrays with floating-point zero tolerance (`1e-9`) |
-| [String Array](string_array_datatype) | `SSTRINGARRAY` — list operations using `""` as the empty slot sentinel |
+| [Basic Datatypes](basic-datatypes) | Scalar types: `BOOL`, integers, floats, and strings — shared `get_val` / `set_val` / `on_change` API |
+| [Bool Array](bool-array-datatype) | `BOOLARRAY` — bit-level access, list operations, bulk mutations |
+| [Numeric Arrays](numeric-array-datatypes) | `SINTARRAY` · `USINTARRAY` · `INTARRAY` · `UINTARRAY` · `DINTARRAY` · `UDINTARRAY` · `LINTARRAY` · `ULINTARRAY` |
+| [Real Arrays](real-array-datatypes) | `REALARRAY` · `LREALARRAY` — same API as numeric arrays with floating-point zero tolerance (`1e-9`) |
+| [String Array](string-array-datatype) | `SSTRINGARRAY` — list operations using `""` as the empty slot sentinel |
 
 ## How It All Fits Together
 
