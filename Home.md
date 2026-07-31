@@ -50,7 +50,7 @@ if __name__ == "__main__":
 
 | Guide | Description |
 |---|---|
-| [Datatypes Overview](batatypes) | All built-in types at a glance, and a step-by-step guide to creating custom datatypes |
+| [Datatypes Overview](datatypes) | All built-in types at a glance, and a step-by-step guide to creating custom datatypes |
 | [Basic Datatypes](basic_datatypes) | Scalar types: `BOOL`, integers, floats, and strings — shared `get_val` / `set_val` / `on_change` API |
 | [BoolArray](bool_array_datatype) | `BOOLARRAY` — bit-level access, list operations, bulk mutations |
 | [Numeric Arrays](numeric_array_datatypes) | `SINTARRAY` · `USINTARRAY` · `INTARRAY` · `UINTARRAY` · `DINTARRAY` · `UDINTARRAY` · `LINTARRAY` · `ULINTARRAY` |
